@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minahil Imtiaz | Web Development Projects</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0b1120;
+            color: #f4f5fb;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: #7545e8;
+            filter: blur(150px);
+            opacity: 0.18;
+            top: -150px;
+            left: -100px;
+            z-index: -1;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: #1679d5;
+            filter: blur(150px);
+            opacity: 0.15;
+            bottom: -150px;
+            right: -100px;
+            z-index: -1;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 65px 0;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 17px;
+            border: 1px solid #38345d;
+            border-radius: 30px;
+            color: #b9a5ff;
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-bottom: 22px;
+            background: rgba(130, 90, 230, 0.08);
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 55px);
+            font-weight: 750;
+            margin-bottom: 15px;
+            letter-spacing: -1.5px;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #a78bfa, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: #a5afc5;
+            font-size: 16px;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .section-heading h2 {
+            font-size: 25px;
+            margin-bottom: 9px;
+        }
+
+        .section-heading p {
+            color: #8995ad;
+            font-size: 14px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .project-card {
+            position: relative;
+            background: rgba(22, 31, 53, 0.85);
+            border: 1px solid #27334c;
+            border-radius: 18px;
+            padding: 28px;
+            text-align: left;
+            transition: 0.3s ease;
+            overflow: hidden;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            border-color: #9275ed;
+            box-shadow: 0 15px 40px rgba(91, 65, 180, 0.18);
+        }
+
+        .project-number {
+            color: #a78bfa;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+        }
+
+        .project-icon {
+            width: 52px;
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 13px;
+            background: rgba(167, 139, 250, 0.13);
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .project-card h3 {
+            font-size: 21px;
+            margin-bottom: 11px;
+        }
+
+        .project-card p {
+            color: #9ba8be;
+            font-size: 14px;
+            line-height: 1.7;
+            min-height: 48px;
+            margin-bottom: 22px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: linear-gradient(90deg, #9270ed, #668ff0);
+            color: white;
+            padding: 11px 18px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .project-link:hover {
+            box-shadow: 0 5px 20px rgba(130, 100, 240, 0.35);
+            gap: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 65px;
+            padding-top: 25px;
+            border-top: 1px solid #263047;
+            color: #7f8ba2;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 650px) {
+            .container {
+                padding: 45px 0;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                margin-bottom: 40px;
+            }
+
+            .project-card {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="hero">
+            <div class="tag">WEB DEVELOPMENT PORTFOLIO</div>
+
+            <h1>Hi, I'm <span>Minahil Imtiaz</span></h1>
+
+            <p>
+                Welcome to my web development projects.
+                Explore my work, built with creativity,
+                modern technologies, and practical skills.
+            </p>
+        </header>
+
+        <section>
+
+            <div class="section-heading">
+                <h2>My Projects</h2>
+                <p>Explore my four completed development projects.</p>
+            </div>
+
+            <div class="projects">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-number">PROJECT 01</div>
+                    <div class="project-icon">💻</div>
+
+                    <h3>Developer Portfolio</h3>
+
+                    <p>
+                        A responsive personal portfolio showcasing
+                        developer skills, projects, and contact details.
+                    </p>
+
+                    <a class="project-link"
+                       href="./01-Developer-Portfolio/index.html">
+                        View Project <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-number">PROJECT 02</div>
+                    <div class="project-icon">📋</div>
+
+                    <h3>Task Manager</h3>
+
+                    <p>
+                        An interactive task management application
+                        to organize, update, and track daily tasks.
+                    </p>
+
+                    <a class="project-link"
+                       href="./02-Task-Manager/index.html">
+                        View Project <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-number">PROJECT 03</div>
+                    <div class="project-icon">🌦️</div>
+
+                    <h3>Weather Dashboard</h3>
+
+                    <p>
+                        A live weather application displaying
+                        weather conditions and forecast information.
+                    </p>
+
+                    <a class="project-link"
+                       href="./03-Weather-Dashboard/index.html">
+                        View Project <span>→</span>
+                    </a>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-number">PROJECT 04</div>
+                    <div class="project-icon">🛍️</div>
+
+                    <h3>Mini Store</h3>
+
+                    <p>
+                        A mini e-commerce store featuring products
+                        and an interactive shopping experience.
+                    </p>
+
+                    <a class="project-link"
+                       href="./04-Mini-Store/index.html">
+                        View Project <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Designed & Developed by Minahil Imtiaz</p>
+            <p>Web Development Internship Projects | 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

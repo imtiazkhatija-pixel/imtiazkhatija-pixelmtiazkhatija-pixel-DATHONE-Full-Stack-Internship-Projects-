@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Search live weather and a five-day forecast for cities around the world.">
+<title>Atmos | Weather Dashboard</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="weather-app">
+  <header class="header"><a class="brand" href="#">atmos<span>.</span></a><span class="live-label"><i></i> LIVE WEATHER</span></header>
+  <section class="intro"><p class="eyebrow">YOUR WEATHER, AT A GLANCE</p><h1>Look outside.<br><span>Know what's ahead.</span></h1><p>Current conditions and a five-day outlook for any city.</p></section>
+  <form class="search-form" id="searchForm"><label class="search-field"><span>⌕</span><input id="cityInput" type="search" placeholder="Search a city, e.g. Lahore" value="Lahore" required aria-label="City name"></label><button id="searchButton">Search <span>↗</span></button></form>
+  <p class="message" id="message" role="status">Weather data is provided by Open-Meteo.</p>
+  <section class="current-card" id="currentCard" aria-live="polite">
+    <div class="current-top"><div><p class="eyebrow">CURRENT WEATHER</p><h2 id="placeName">Lahore, Pakistan</h2><p id="currentDate">Today</p></div><div class="weather-symbol" id="currentIcon">☀</div></div>
+    <div class="temperature-row"><strong id="temperature">--°</strong><div><h3 id="condition">Loading weather</h3><p id="feelsLike">Please wait</p></div></div>
+    <div class="metrics"><article><span>HUMIDITY</span><strong id="humidity">--%</strong></article><article><span>WIND SPEED</span><strong id="wind">-- km/h</strong></article><article><span>PRESSURE</span><strong id="pressure">-- hPa</strong></article><article><span>UV INDEX</span><strong id="uv">--</strong></article></div>
+  </section>
+  <section class="forecast-section"><div class="section-heading"><div><p class="eyebrow">PLAN AHEAD</p><h2>5-day forecast</h2></div><span id="forecastUnit">°C</span></div><div class="forecast-grid" id="forecastGrid"><div class="forecast-placeholder">Your forecast will appear here.</div></div></section>
+  <footer>Weather data: <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a> · Location search: Open-Meteo Geocoding</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

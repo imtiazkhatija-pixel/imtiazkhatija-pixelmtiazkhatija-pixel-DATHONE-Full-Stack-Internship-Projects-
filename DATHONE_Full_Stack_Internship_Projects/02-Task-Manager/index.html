@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A focused task manager and productivity tracker.">
+  <title>Daymark | Task Manager</title><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#">daymark<span>.</span></a>
+      <p class="side-label">WORKSPACE</p>
+      <button class="side-link active" data-filter="all"><span>▦</span> All tasks <b id="allCount">0</b></button>
+      <button class="side-link" data-filter="active"><span>◷</span> In progress <b id="activeCount">0</b></button>
+      <button class="side-link" data-filter="completed"><span>✓</span> Completed <b id="completedCount">0</b></button>
+      <p class="side-label category-label">CATEGORIES</p>
+      <button class="category-link" data-category="Study"><i class="purple"></i> Study</button>
+      <button class="category-link" data-category="Work"><i class="orange"></i> Work</button>
+      <button class="category-link" data-category="Personal"><i class="green"></i> Personal</button>
+      <div class="sidebar-bottom"><div class="mini-avatar">MI</div><div><strong>My workspace</strong><small>Personal planner</small></div></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div><p class="date-label" id="todayLabel"></p><h1>Good things take <span>one task at a time.</span></h1></div><div class="top-avatar">MI</div></header>
+      <section class="summary-grid">
+        <article class="summary-card"><span class="summary-icon purple-bg">▦</span><p>Total tasks</p><strong id="summaryTotal">0</strong><small>Everything on your list</small></article>
+        <article class="summary-card"><span class="summary-icon green-bg">✓</span><p>Completed</p><strong id="summaryDone">0</strong><small>Small wins add up</small></article>
+        <article class="summary-card"><span class="summary-icon orange-bg">◷</span><p>Remaining</p><strong id="summaryLeft">0</strong><small>Keep your momentum</small></article>
+      </section>
+      <section class="task-panel">
+        <div class="panel-heading"><div><p class="overline">YOUR PLANNER</p><h2 id="listTitle">All tasks</h2></div><span class="task-total" id="visibleCount">0 tasks</span></div>
+        <form id="taskForm" class="task-form">
+          <input id="taskTitle" type="text" maxlength="90" placeholder="What needs to get done?" required aria-label="Task title">
+          <select id="taskCategory" aria-label="Task category"><option>Study</option><option>Work</option><option>Personal</option></select>
+          <input id="taskDate" type="date" aria-label="Due date">
+          <button class="add-button" type="submit">＋ Add task</button>
+        </form>
+        <div class="toolbar"><label class="search-box">⌕ <input id="searchInput" type="search" placeholder="Search tasks..."></label><div class="filter-pills"><button class="filter-pill selected" data-filter="all">All</button><button class="filter-pill" data-filter="active">Active</button><button class="filter-pill" data-filter="completed">Done</button></div></div>
+        <div class="task-list" id="taskList" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState"><div>✳</div><h3>Your list is clear.</h3><p>Add a task above and make today count.</p></div>
+      </section>
+      <footer class="app-footer">Your tasks are saved in this browser using localStorage.</footer>
+    </main>
+  </div>
+  <dialog id="editDialog" class="edit-dialog"><form id="editForm"><p class="overline">UPDATE TASK</p><h2>Edit task</h2><input id="editTitle" maxlength="90" required><select id="editCategory"><option>Study</option><option>Work</option><option>Personal</option></select><input id="editDate" type="date"><div class="dialog-actions"><button type="button" class="cancel-button" id="cancelEdit">Cancel</button><button class="add-button">Save changes</button></div></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

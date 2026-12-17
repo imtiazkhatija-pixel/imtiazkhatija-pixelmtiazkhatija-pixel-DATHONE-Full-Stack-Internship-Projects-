@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="A modern demo store with product search, filters, and a persistent cart."><title>Forma | Everyday Objects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header"><div class="nav-wrap"><a class="brand" href="#">forma<span>.</span></a><nav><a href="#catalog">Shop</a><a href="#story">Our approach</a></nav><button class="cart-open" id="cartOpen">Bag <span id="cartCount">0</span></button></div></header>
+<main>
+<section class="hero"><div class="hero-inner"><p class="eyebrow">THE EVERYDAY EDIT / 2026</p><h1>Good design.<br><span>Better everyday.</span></h1><p>Thoughtful finds for work, life, and everything in between.</p><a href="#catalog" class="hero-link">Explore the collection ↓</a></div><div class="hero-shape"><div class="shape-circle"></div><div class="shape-card">FORM<br>MEETS<br>FUNCTION<span>✳</span></div></div></section>
+<section class="catalog-section" id="catalog"><div class="section-head"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Explore the collection</h2></div><span id="resultCount">Loading products...</span></div>
+<div class="catalog-tools"><label class="search"><span>⌕</span><input id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"></label><div class="category-filters" id="categoryFilters"><button class="active" data-category="all">All</button><button data-category="electronics">Electronics</button><button data-category="jewelery">Jewelry</button><button data-category="men's clothing">Men</button><button data-category="women's clothing">Women</button></div></div>
+<div class="product-grid" id="productGrid"><div class="loading-card">Loading the collection...</div></div>
+</section>
+<section class="story" id="story"><p class="eyebrow">A LITTLE LESS, A LITTLE BETTER</p><h2>Useful things.<br><span>Chosen with care.</span></h2><p>This is a demo storefront built to practise product APIs, filtering, cart state, and checkout flow.</p></section>
+</main>
+<footer>FORMA DEMO STORE · Practice project, not a real shop.</footer>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button id="cartClose" class="close-button" aria-label="Close cart">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-summary"><div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><div><span>Shipping</span><strong id="shipping">$0.00</strong></div><div><span>Estimated tax (8%)</span><strong id="tax">$0.00</strong></div><div class="grand-total"><span>Total</span><strong id="total">$0.00</strong></div><button id="checkoutButton" class="checkout-button">Continue to checkout ↗</button><p class="demo-note">Demo checkout only. No payment is collected.</p></div></aside>
+<dialog id="checkoutDialog" class="checkout-dialog"><button id="checkoutClose" class="close-button" aria-label="Close">×</button><p class="eyebrow">ORDER SUMMARY</p><h2>You're all set.</h2><p id="orderMessage">Your demo order has been prepared.</p><button id="finishOrder" class="checkout-button">Back to store</button></dialog>
+<script src="script.js"></script></body></html>
